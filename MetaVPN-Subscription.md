@@ -6,4 +6,4 @@
 * Mega：每月流量500GB流量，全部开通的服务器都可用，无限制。
 
 ### RapidAPI 订阅支付
-需要登录RapidAPI后在[https://rapidapi.com/developer/billing/billing-information](https://rapidapi.com/developer/billing/billing-information)设置信用卡，点击Edit按钮后输入自己的信用卡即可
+需要登录RapidAPI后在[https://rapidapi.com/developer/billing/billing-information](https://rapidapi.com/developer/billing/billing-information)设置信用卡，点击Edit按钮后输入即可
