@@ -1,6 +1,8 @@
 [MetaVPN ](https://rapidapi.com/zh/metavpn/api/meta-v1)是依托 [rapidapi.com](https://rapidapi.com)(以下简称RapidAPI)建立的机场，提供一些API接口实现了机场的基本功能，所以有以下优缺点：
 
 ## 优点
+* _**永久免费**_：免费订阅基本套餐可每月使用5GB流量，不限制链接数，随时可升级。
+
 * _**避免和谐失联**_：由于不提供WEB界面访问，所以用户(包括邪恶用户)无法知道MetaVPN的网站及后台，避免了很多的问题，包括和谐等等一系列的麻烦(失联或用户到处找不到网址等等)。
 
 * _**账户快速注册**_：注册RapidAPI账户后，即可轻松使用MetaVPN，无需另外一套需要保存的账户名和密码(若有github一键登录RapidAPI更好)。
