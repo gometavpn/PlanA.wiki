@@ -12,10 +12,12 @@ Welcome to the PlanA wiki!
 - Windows
   - [v2rayN](https://github.com/2dust/v2rayN)
   - [Netch (NetFilter & TUN/TAP)](https://github.com/NetchX/Netch)
+  - [clash_for_windows](https://github.com/Fndroid/clash_for_windows_pkg/releases)
 - Android
   - [v2rayNG](https://github.com/2dust/v2rayNG)
   - [AnXray](https://github.com/XTLS/AnXray)
   - [Kitsunebi](https://github.com/rurirei/Kitsunebi/tree/release_xtls)
+  - [ClashForAndroid](https://github.com/Kr328/ClashForAndroid/releases)
 - iOS & macOS (with M1 chip)
   - [Shadowrocket](https://apps.apple.com/app/shadowrocket/id932747118)
 - macOS (Intel chip & M1 chip)
