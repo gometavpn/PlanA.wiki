@@ -6,4 +6,4 @@ Welcome to the PlanA wiki!
 [https://github.com/v2fly/v2ray-core/releases](https://github.com/v2fly/v2ray-core/releases)
 
 * Windows
-> > v2rayN
+1.  v2rayN
