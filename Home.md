@@ -2,6 +2,7 @@ Welcome to the PlanA wiki!
 
 ### 开源客户端推荐
 [https://github.com/v2fly/v2ray-core/releases](https://github.com/v2fly/v2ray-core/releases)
+所有开源客户端基本都支持使用订阅链接
 
 - OpenWrt
   - [PassWall](https://github.com/xiaorouji/openwrt-passwall)
